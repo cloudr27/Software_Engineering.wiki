@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Квартальное планирование и кросс-командная работа</h1>
-<p>Документ описывает, как мы планируем работу больше чем на три спринта вперёд и как управляем зависимостями между командами. Он дополняет <a href="https://claude.ai/chat/Proccess">Регламент разработки (Process)</a> и <a href="https://claude.ai/chat/Branching%E2%80%90and%E2%80%90Versioning%E2%80%90Strategy">Стратегию ветвления и версионирования</a>.</p>
+<p>Документ описывает, как мы планируем работу больше чем на три спринта вперёд и как управляем зависимостями между командами. Он дополняет <a href="https://claude.ai/chat/Proccess">Регламент разработки (Process)</a> и <a href="https://claude.ai/chat/Branching‐and‐Versioning‐Strategy">Стратегию ветвления и версионирования</a>.</p>
 <h2>1. Горизонт планирования и цель</h2>
 
 Параметр | Значение
@@ -16,13 +16,13 @@ Milestone | Q1: MVP HelpDesk, срок 10.01.2027
 <h2>8. Связанные документы</h2>
 <ul>
 <li><a href="https://claude.ai/chat/Proccess">Регламент разработки (Process)</a></li>
-<li><a href="https://claude.ai/chat/Branching%E2%80%90and%E2%80%90Versioning%E2%80%90Strategy">Стратегия ветвления и версионирования</a></li>
+<li><a href="https://claude.ai/chat/Branching‐and‐Versioning‐Strategy">Стратегия ветвления и версионирования</a></li>
 <li>Roadmap проекта и milestone <strong>Q1: MVP HelpDesk</strong> в GitHub</li>
 </ul></body></html><!--EndFragment-->
 </body>
 </html># Квартальное планирование и кросс-командная работа
 
-Документ описывает, как мы планируем работу больше чем на три спринта вперёд и как управляем зависимостями между командами. Он дополняет [[Регламент разработки (Process)](https://claude.ai/chat/Proccess)](Proccess) и [[Стратегию ветвления и версионирования](https://claude.ai/chat/Branching%E2%80%90and%E2%80%90Versioning%E2%80%90Strategy)](Branching%E2%80%90and%E2%80%90Versioning%E2%80%90Strategy).
+Документ описывает, как мы планируем работу больше чем на три спринта вперёд и как управляем зависимостями между командами. Он дополняет [[Регламент разработки (Process)](https://claude.ai/chat/Proccess)](Proccess) и [[Стратегию ветвления и версионирования](https://claude.ai/chat/Branching‐and‐Versioning‐Strategy)](Branching‐and‐Versioning‐Strategy).
 
 ## 1. Горизонт планирования и цель
 
@@ -130,5 +130,5 @@ ROAM: Resolved (устранён), Owned (назначен ответствен�
 
 ## 8. Связанные документы
 - [[Регламент разработки (Process)](https://claude.ai/chat/Proccess)](Proccess)
-- [[Стратегия ветвления и версионирования](https://claude.ai/chat/Branching%E2%80%90and%E2%80%90Versioning%E2%80%90Strategy)](Branching%E2%80%90and%E2%80%90Versioning%E2%80%90Strategy)
+- [[Стратегия ветвления и версионирования](https://claude.ai/chat/Branching‐and‐Versioning‐Strategy)](Branching%E2%80%90and%E2%80%90Versioning%E2%80%90Strategy)
 - Roadmap проекта и milestone **Q1: MVP HelpDesk** в GitHub
