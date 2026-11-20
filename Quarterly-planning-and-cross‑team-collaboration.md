@@ -39,7 +39,7 @@ Milestone | Q1: MVP HelpDesk, срок 10.01.2027
 - **Issues → Relationships (Blocked by / Blocking)**: зависимости между задачами.
 - Поля проекта: `Team`, `Start date`, `Target date`, `Sprint` (итерации по 1 неделе).
 
-> Ссылка на Roadmap: *(вставить ссылку на вид «View 2» проекта)*
+> Ссылка на Roadmap: *<img width="1280" height="731" alt="image" src="https://github.com/user-attachments/assets/85d7fcbd-1992-4012-b5ac-8f403d2ec01f" />*
 > Скриншот диаграммы Ганта: *(вставить через Edit → перетащить файл)*
 
 ## 2. Команды и роли
